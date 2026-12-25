@@ -1,0 +1,33 @@
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://uiwang.hprinter.co.kr/sitemap.xml
+
+#DaumWebMasterTool:c02485a411ee3db5285f8cf399dadc5cdbd41a4648ca926a8d2ba2b847b1b804:eTPF54DGjhfRYhIYZmI2MQ==
